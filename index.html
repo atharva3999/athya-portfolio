@@ -5333,7 +5333,7 @@ const ILL = {
 const WORK = [
   { id: 'zams', co: 'zams', k: 'AI platform', s: '2.5→4.5 rating', t: 'Zams', d: 'People built AI models every week and didn’t trust them. I designed a check that catches bad data before a model is built.', tags: ['0-to-1', 'Design system'] },
   { id: 'cpi', co: 'cpi', k: 'Healthcare AI', s: 'AI assistant', t: 'VedAi', d: 'An AI assistant for psychiatrists. The answer first, the source beside it, the doctor in charge.', tags: ['AI UX', 'Healthcare'] },
-  { id: 'witt', co: 'witt', k: 'Health · Non-profit', s: '32→74%', t: 'WiTT', d: 'A gift registry for cancer patients. People ask once, the people around them show up. Donation completion went from 32% to 74%.', tags: ['Research', 'Service design'] },
+  { id: 'witt', co: 'witt', k: 'Health · Non-profit', s: '32→74%', t: 'WiTT', d: 'A social platform where people facing cancer ask for money, meals, rides and company. Finished donations went from 32% to 74%.', tags: ['Research', 'Service design'] },
   { id: 'handshake', co: 'side', k: 'UX research', s: 'SUS 47/100', t: 'Handshake', d: 'A usability study of the student job platform. It scored 47 out of 100. We found the four reasons why.', tags: ['Usability testing', 'Heuristics'] },
   { id: 'synq', co: 'side', k: 'Design to code', s: '1-click code', t: 'Synq', d: 'Click a design kit component, copy its exact Tailwind code. Designed and built it myself.', tags: ['Design systems', 'Built with AI'] },
   { id: 'planease', co: 'side', k: 'Travel AI', s: '20 people tested', t: 'PlanEase', d: 'A travel app that asks a few questions and builds the trip for you.', tags: ['Conversational UI', 'AI product'] },
@@ -5597,9 +5597,9 @@ const CASES = {
   witt: {
     title: 'WiTT', sub: 'Associate UX Designer / 12 months / Team 4 → 9 / iOS · Android · Web',
     theme: { ac: '#34449C', ac2: '#5468CF', tint: '#E8EAF4', btn: '#5468CF', g1: '#FF7A1A' },
-    sum: 'It’s like a gift registry for cancer patients. Every patient hears “let me know if you need anything.” Almost none of them answer it. WiTT gave them a way to ask once, for a ride, a meal, or this month’s rent, and gave the people around them a way to show up.',
+    sum: 'A social platform where people facing cancer ask for help, financial or not, before and after treatment. Every patient hears “let me know if you need anything.” Almost none of them answer it. WiTT gave them a way to ask once, for a ride, a meal, or this month’s rent, and gave the people around them a way to show up.',
     key: [['32→74%', 'donation completion'], ['~2×', 'average gift size'], ['41%', 'donors came back'], ['+58%', 'organic acquisition']],
-    greet: 'This is WiTT, a gift registry for cancer patients. Donation completion went from 32% to 74%. Ask me anything, or pick a question.',
+    greet: 'This is WiTT, where people facing cancer ask for help, money or otherwise. Finished donations went from 32% to 74%. Ask me anything, or pick a question.',
     blocks: [
       { t: 'hero', m: ['wReg', 'wVideo', 'wThanks'], img: 'img/witt-hero.webp', alt: 'WiTT on a phone and in a browser, showing Allison’s registry', cap: 'WiTT on mobile and web. Consumer, commerce and payments, community.' },
       { t: 'sec', id: 'problem', n: 'The problem', h: 'Medicine has a plan for cancer. The rest of life doesn’t.', p: ['The hospital books the scans and schedules the infusions. Nobody books the ride home, the week of groceries, or the dog walk on a day the patient can’t stand.', 'Those needs never show up in a treatment plan, so they go unmet. Friends want to help. The patient doesn’t know how to ask. Both sides wait.'] },
@@ -6163,8 +6163,8 @@ const CS_HEAD = {
   planease: { pill: ['PlanEase', 'AI travel app', 'iOS', 'Concept'], h: 'Planning a trip without twenty open tabs.',
     line: 'A travel app that asks a few questions and builds the trip for you. We tested it with 20 people over four rounds.',
     meta: [['Role', 'UX designer'], ['Time', '4 weeks'], ['Team', 'Design team'], ['Platform', 'iOS']] },
-  witt: { pill: ['WiTT', 'Consumer', 'Payments', 'Shipped'], h: 'A gift list for people with cancer.',
-    line: 'Friends want to help but don’t know how. WiTT shows them exactly what’s needed. Finished donations went from 32% to 74%.',
+  witt: { pill: ['WiTT', 'Consumer', 'Payments', 'Shipped'], h: 'WiTT, where people facing cancer ask for help.',
+    line: 'Money, meals, rides, company. Before and after treatment, one place to ask and one place to give. Finished donations went from 32% to 74%.',
     meta: [['Role', 'Associate UX designer'], ['Time', '12 months'], ['Team', '4 → 9'], ['Platform', 'iOS · Android · Web']] }
 };
 const CS_GUIDE = {
@@ -6679,7 +6679,7 @@ document.querySelectorAll('.work3 [data-case]').forEach(a => {
   const grid = $('#m3Grid'); if (!grid) return;
   // each card: who and what role, the problem in plain words, what I did, two results with labels, and the real product where I have it
   const CARD = {
-    witt: { k: 'WiTT · Associate UX designer · 2022–23', t: 'Cancer patients ask for help once. Their people show up.', d: 'A gift registry that turns “let me know if you need anything” into a list people can act on. We tested three versions of every key screen.', r: [['32%→74%', 'donation completion'], ['~2×', 'average gift']], m: 'iOS · Android · Web', shot: 'witt' },
+    witt: { k: 'WiTT · Associate UX designer · 2022–23', t: 'WiTT, where people facing cancer ask for help.', d: 'Money, meals, rides, company. Before and after treatment, one place to ask and one place to give. We tested three versions of every key screen.', r: [['32%→74%', 'donation completion'], ['~2×', 'average gift']], m: 'iOS · Android · Web', shot: 'witt' },
     zams: { k: 'Zams · Founding product designer · 2024–26', t: 'People built AI every week. Now they trust what they build.', d: 'People uploaded messy data and got bad models. I designed a check that catches it first, in plain words, with the fix beside it.', r: [['100→149', 'models built a week'], ['2.5→4.5', 'rating out of 5']], m: 'Web · Sheets · Airtable · Snowflake', shot: 'zams' },
     nlq: { k: 'Zams · Query builder · GenAI', t: 'You see how the AI read your question before it runs.', d: 'An explain-then-execute step, so nobody trusts a wrong answer by accident.', r: [['~60%', 'adoption'], ['10+', 'GenAI features at Zams']], m: 'Web · LLM UX' },
     surplus: { k: 'Surplus · Fintech', t: 'A fintech app, reworked from sign-up onward.', d: 'Onboarding and the core flows, redesigned across mobile and web, then A/B tested before shipping.', r: [['+20%', 'engagement'], ['2', 'platforms, one system']], m: 'Mobile · Web' },
@@ -7737,9 +7737,9 @@ function pointToWork() {
       top: 'Senior designer.', also: ['Also compliance.', 'Also the HIPAA guy.'], most: 'Mostly designer.',
       line: '$ healthcare AI. a lot of forms. he survived.', react: 'shrug', aria: "Carolina's Psychiatric Institute, Senior Designer, Charlotte, 2024, stamped returned" },
     { co: 'WITT', role: 'Associate UX', yr: 'REMOTE · 2022–23', stamp: 'Returned', sc: 'var(--kumkum)', lc: '#5E8A66', ph: '#B8D4C0',
-      back: 'Donations went from 32% to 74%.', backS: 'A gift registry for cancer patients',
+      back: 'Donations went from 32% to 74%.', backS: 'Help for people facing cancer',
       top: 'Associate UX designer.', also: ['Also researcher.', 'Also the A/B/C guy.'], most: 'Mostly designer.',
-      line: '$ a registry for people going through cancer. 32% to 74%.', react: 'cheer', aria: 'WiTT, Associate UX Designer, remote, 2022 to 2023, stamped returned' }
+      line: '$ help for people facing cancer. 32% to 74%.', react: 'cheer', aria: 'WiTT, Associate UX Designer, remote, 2022 to 2023, stamped returned' }
   ];
   let bi = 0, hlTimers = [];
   const q = s => b.querySelector(s);
